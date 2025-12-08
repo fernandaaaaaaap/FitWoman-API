@@ -2,7 +2,8 @@ Documentación API - Entrenamientos
 API para gestionar entrenamientos y fotos.
 
 Servidor
-El servidor corre en: http://localhost:3000
+El servidor corre en: http://localhost:3000 y la url de Render es: https://fitwoman-api.onrender.com
+
 
 1)Create entrenamiento
 metodo POST
@@ -85,7 +86,10 @@ Body: Ninguno
 
    adjunto evidencia de una prueba:
    ![WhatsApp Image 2025-12-07 at 6 09 06 PM](https://github.com/user-attachments/assets/2df9b9fa-8ccb-42c8-b191-8504a5b75b83)
-   
+
+    <img width="552" height="370" alt="image" src="https://github.com/user-attachments/assets/98adc952-dc9e-4184-9795-2e0c17225c18" />
+
+
 
 
 
